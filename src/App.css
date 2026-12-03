@@ -1,0 +1,191 @@
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+/* Main App */
+.App {
+    min-height: 100vh;
+    text-align: center;
+    padding: 35px 20px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.App h1 {
+    font-size: 32px;
+    font-weight: 800;
+    color: #253858;
+    margin-bottom: 25px;
+    letter-spacing: -1px;
+}
+
+/* Navigation */
+nav {
+    background: linear-gradient(120deg, #312e81, #6d28d9, #9333ea);
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 45px;
+    box-shadow: 0 5px 20px rgba(49, 46, 129, 0.25);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #fde68a;
+    transform: translateY(-2px);
+}
+
+/* Main Buttons */
+.App > button {
+    padding: 13px 24px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(120deg, #7c3aed, #4f46e5);
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 14px;
+    margin: 8px;
+    box-shadow: 0 5px 15px rgba(124, 58, 237, 0.2);
+    transition: 0.3s;
+}
+
+.App > button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(124, 58, 237, 0.3);
+}
+
+.App > button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* User Container */
+.user-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 28px;
+    margin: 35px auto;
+    max-width: 1250px;
+}
+
+/* User Card */
+.user-card {
+    width: 285px;
+    padding: 25px 20px;
+    background: white;
+    border-radius: 20px;
+    border: 1px solid #e9e5f5;
+    box-shadow: 0 8px 25px rgba(48, 35, 90, 0.08);
+    transition: all 0.35s ease;
+    overflow-wrap: anywhere;
+}
+
+.user-card:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 15px 35px rgba(79, 70, 229, 0.15);
+    border-color: #c4b5fd;
+}
+
+.user-card img {
+    width: 115px;
+    height: 115px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #ede9fe;
+    padding: 3px;
+    transition: 0.3s;
+}
+
+.user-card:hover img {
+    border-color: #8b5cf6;
+    transform: scale(1.05);
+}
+
+.user-card h2,
+.user-card h3 {
+    color: #312e81;
+    font-size: 19px;
+    font-weight: 700;
+    margin: 15px 0;
+}
+
+.user-card p {
+    color: #64748b;
+    font-size: 13px;
+    margin: 12px 0;
+    line-height: 1.6;
+}
+
+/* Card Buttons */
+.user-card button {
+    padding: 10px 24px;
+    border: none;
+    border-radius: 9px;
+    background: linear-gradient(120deg, #7c3aed, #4f46e5);
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.user-card button:hover {
+    background: #312e81;
+    transform: scale(1.04);
+}
+
+/* Saved Profiles */
+.saved-container {
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.saved-container h2 {
+    color: #312e81;
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+
+    nav {
+        gap: 20px;
+        padding: 17px 10px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .App {
+        padding: 25px 10px;
+    }
+
+    .App h1 {
+        font-size: 24px;
+    }
+
+    .user-card {
+        width: 100%;
+        max-width: 330px;
+    }
+
+    .user-container {
+        gap: 18px;
+    }
+
+    .saved-container h2 {
+        font-size: 23px;
+    }
+}
